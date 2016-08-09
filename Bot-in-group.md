@@ -1,0 +1,1 @@
+# Having a bot in a group chat
