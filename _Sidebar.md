@@ -1,1 +1,5 @@
-# [[Home|Home]]
+### [[Home|Home]]
+#### [[Description and About|Bot Description]]
+#### [[User Photo|Bot Photo]]
+#### [[Adding a bot to a group|Bot in group]]
+#### [[Commands|Bot Commands]]
